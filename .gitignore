@@ -1,0 +1,16 @@
+# 编译产物
+*.o
+*.a
+/chatroom
+/test_codec
+/test_history
+
+# SQLite 运行时文件
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+# 测试收到的文件与日志
+recv_*
+*.log
